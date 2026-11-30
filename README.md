@@ -111,41 +111,41 @@
 
 - [CPU Cache、VIPT 与 Cache Miss 工作机制](./10-计算机组成原理/CO-01-缓存-CPU-Cache与VIPT.md)
 
-### 11-计算机网络
+### 11-通信协议
 
-- [数字通信基础：香农公式、数字调制与眼图](./11-计算机网络/NET-01-物理层-数字通信基础.md)
-- [TCP 三次握手与四次挥手 笔记](./11-计算机网络/NET-02-传输层-TCP三次握手与四次挥手.md)
-- [滑动窗口协议（Sliding Window Protocol）学习笔记](./11-计算机网络/NET-03-传输层-滑动窗口与GBN.md)
-- [HTTP 与 TCP 的分工：urlopen 什么时候建连、什么时候关 笔记](./11-计算机网络/NET-04-应用层-HTTP与TCP的分工.md)
-- [socket 与 TCP/IP 的关系 笔记](./11-计算机网络/NET-05-socket与协议栈的关系.md)
-- [read() 到底做了什么：内核代收、ACK、窗口与反压 笔记](./11-计算机网络/NET-06-传输层-接收窗口与反压.md)
+- [SLIP 与 PPP 协议学习笔记：点对点链路怎么传 IP 包](./11-通信协议/PROTO-01-链路层-SLIP与PPP.md)
 
-### 12-Python
+### 12-计算机网络
 
-- [Python print函数讲解](./12-Python/Python-01-基础-print与输入输出.md)
-- [Python 对象模型笔记：名字是标签，对象是实物](./12-Python/Python-02-对象-名字与对象模型.md)
-- [Python 入门学习问答合集](./12-Python/Python-03-基础-入门问答合集.md)
-- [Python 异常处理与文件读写问答](./12-Python/Python-04-文件-异常处理与文件读写.md)
-- [Python 模块与包问答](./12-Python/Python-05-模块-模块与包.md)
-- [Python 网络请求问答](./12-Python/Python-06-网络-HTTP请求与urllib.md)
-- [Python subprocess 模块讲解](./12-Python/Python-07-进程-subprocess与子进程.md)
+- [数字通信基础：香农公式、数字调制与眼图](./12-计算机网络/NET-01-物理层-数字通信基础.md)
+- [TCP 三次握手与四次挥手 笔记](./12-计算机网络/NET-02-传输层-TCP三次握手与四次挥手.md)
+- [滑动窗口协议（Sliding Window Protocol）学习笔记](./12-计算机网络/NET-03-传输层-滑动窗口与GBN.md)
+- [HTTP 与 TCP 的分工：urlopen 什么时候建连、什么时候关 笔记](./12-计算机网络/NET-04-应用层-HTTP与TCP的分工.md)
+- [socket 与 TCP/IP 的关系 笔记](./12-计算机网络/NET-05-socket与协议栈的关系.md)
+- [read() 到底做了什么：内核代收、ACK、窗口与反压 笔记](./12-计算机网络/NET-06-传输层-接收窗口与反压.md)
 
-### 13-LLM
+### 13-Python
 
-- [大模型 API 调用基础](./13-LLM/LLM-01-接口-API调用基础.md)
-- [一次 API 请求的完整旅程](./13-LLM/LLM-02-接口-一次请求的完整旅程.md)
-- [messages 与多轮对话：上一轮的数据是怎么发出去的](./13-LLM/LLM-03-对话-messages与多轮对话.md)
-- [大模型结构化输出（JSON）](./13-LLM/LLM-04-输出-结构化输出.md)
-- [上下文窗口（Context Window）](./13-LLM/LLM-05-上下文-窗口与上限.md)
-- [长会话的上下文管理](./13-LLM/LLM-06-上下文-长会话管理.md)
-- [长期记忆的三层设计](./13-LLM/LLM-07-记忆-长期记忆三层设计.md)
-- [Token 计费与缓存](./13-LLM/LLM-08-计费-Token计费与缓存.md)
-- [大模型服务的数据留存与隐私边界](./13-LLM/LLM-09-安全-数据留存与隐私边界.md)
-- [智能体运行方式与工具调用](./13-LLM/LLM-10-智能体-运行方式与工具调用.md)
+- [Python print函数讲解](./13-Python/Python-01-基础-print与输入输出.md)
+- [Python 对象模型笔记：名字是标签，对象是实物](./13-Python/Python-02-对象-名字与对象模型.md)
+- [Python 入门学习问答合集](./13-Python/Python-03-基础-入门问答合集.md)
+- [Python 异常处理与文件读写问答](./13-Python/Python-04-文件-异常处理与文件读写.md)
+- [Python 模块与包问答](./13-Python/Python-05-模块-模块与包.md)
+- [Python 网络请求问答](./13-Python/Python-06-网络-HTTP请求与urllib.md)
+- [Python subprocess 模块讲解](./13-Python/Python-07-进程-subprocess与子进程.md)
 
-### 14-通信协议
+### 14-LLM
 
-- [SLIP 与 PPP 协议学习笔记：点对点链路怎么传 IP 包](./14-通信协议/PROTO-01-链路层-SLIP与PPP.md)
+- [大模型 API 调用基础](./14-LLM/LLM-01-接口-API调用基础.md)
+- [一次 API 请求的完整旅程](./14-LLM/LLM-02-接口-一次请求的完整旅程.md)
+- [messages 与多轮对话：上一轮的数据是怎么发出去的](./14-LLM/LLM-03-对话-messages与多轮对话.md)
+- [大模型结构化输出（JSON）](./14-LLM/LLM-04-输出-结构化输出.md)
+- [上下文窗口（Context Window）](./14-LLM/LLM-05-上下文-窗口与上限.md)
+- [长会话的上下文管理](./14-LLM/LLM-06-上下文-长会话管理.md)
+- [长期记忆的三层设计](./14-LLM/LLM-07-记忆-长期记忆三层设计.md)
+- [Token 计费与缓存](./14-LLM/LLM-08-计费-Token计费与缓存.md)
+- [大模型服务的数据留存与隐私边界](./14-LLM/LLM-09-安全-数据留存与隐私边界.md)
+- [智能体运行方式与工具调用](./14-LLM/LLM-10-智能体-运行方式与工具调用.md)
 
 ### 15-其他
 
