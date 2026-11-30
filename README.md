@@ -107,13 +107,13 @@
 - [Linux 图形系统的本质](./09-图形系统/GUI-01-架构-Linux图形系统本质.md)
 - [图形界面与 Qt](./09-图形系统/GUI-02-应用-图形界面与QT.md)
 
-### 10-计算机组成原理
+### 10-通信协议
 
-- [CPU Cache、VIPT 与 Cache Miss 工作机制](./10-计算机组成原理/CO-01-缓存-CPU-Cache与VIPT.md)
+- [SLIP 与 PPP 协议学习笔记：点对点链路怎么传 IP 包](./10-通信协议/PROTO-01-链路层-SLIP与PPP.md)
 
-### 11-通信协议
+### 11-计算机组成原理
 
-- [SLIP 与 PPP 协议学习笔记：点对点链路怎么传 IP 包](./11-通信协议/PROTO-01-链路层-SLIP与PPP.md)
+- [CPU Cache、VIPT 与 Cache Miss 工作机制](./11-计算机组成原理/CO-01-缓存-CPU-Cache与VIPT.md)
 
 ### 12-计算机网络
 
