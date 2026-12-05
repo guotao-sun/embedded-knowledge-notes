@@ -25,9 +25,10 @@
 <text x="660" y="392" font-family="Noto Sans CJK SC" font-size="14" fill="#7b8794" text-anchor="start">情绪评估</text>
 <line x1="726" y1="570" x2="988" y2="570" stroke="#475569" stroke-width="2.8" marker-end="url(#arr)"/>
 <text x="862" y="600" font-family="Noto Sans CJK SC" font-size="14" fill="#7b8794" text-anchor="middle">加权／调制</text>
-<line x1="1050" y1="528" x2="1050" y2="268" stroke="#475569" stroke-width="2.8" marker-end="url(#arr)"/>
-<line x1="1108" y1="262" x2="1108" y2="522" stroke="#475569" stroke-width="2.8" marker-end="url(#arr)"/>
-<text x="1030" y="400" font-family="Noto Sans CJK SC" font-size="14" fill="#7b8794" text-anchor="end">双向：内容与索引</text>
+<line x1="1050" y1="262" x2="1050" y2="522" stroke="#475569" stroke-width="2.8" marker-end="url(#arr)"/>
+<line x1="1108" y1="528" x2="1108" y2="268" stroke="#475569" stroke-width="2.8" marker-end="url(#arr)"/>
+<text x="1036" y="398" font-family="Noto Sans CJK SC" font-size="14" fill="#7b8794" text-anchor="end">视觉信息传入</text>
+<text x="1122" y="398" font-family="Noto Sans CJK SC" font-size="14" fill="#7b8794" text-anchor="start">索引与组合回传</text>
 <line x1="640" y1="612" x2="640" y2="842" stroke="#475569" stroke-width="2.8" marker-end="url(#arr)"/>
 <text x="660" y="745" font-family="Noto Sans CJK SC" font-size="14" fill="#7b8794" text-anchor="start">身体反应</text>
 </g>
