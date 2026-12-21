@@ -133,6 +133,7 @@
 - [Python 模块与包问答](./13-Python/Python-05-模块-模块与包.md)
 - [Python 网络请求问答](./13-Python/Python-06-网络-HTTP请求与urllib.md)
 - [Python subprocess 模块讲解](./13-Python/Python-07-进程-subprocess与子进程.md)
+- [Python with 关键字专题：上下文管理机制](./13-Python/Python-08-语法-with关键字上下文管理.md)
 
 ### 14-LLM
 
