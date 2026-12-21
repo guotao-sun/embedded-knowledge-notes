@@ -134,6 +134,7 @@
 - [Python 网络请求问答](./13-Python/Python-06-网络-HTTP请求与urllib.md)
 - [Python subprocess 模块讲解](./13-Python/Python-07-进程-subprocess与子进程.md)
 - [Python with 关键字专题：上下文管理机制](./13-Python/Python-08-语法-with关键字上下文管理.md)
+- [Python 可迭代对象、迭代器与 `__iter__()` 调用关系](./13-Python/Python-09-语法-可迭代对象与迭代器.md)
 
 ### 14-LLM
 
