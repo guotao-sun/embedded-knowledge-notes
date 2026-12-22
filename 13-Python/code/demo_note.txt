@@ -1,0 +1,3 @@
+Hello from Python!
+Line 2: learning file I/O.
+Line 3: appended by 'a' mode.

@@ -92,11 +92,13 @@ Python 在嵌入式学习里是辅助工具，主战场是 C / 内核 / 驱动�
 
 Python **没有 catch 关键字**，异常处理三个关键字是 `try` / `except` / `finally`（外加可选 `else`）。Python 的 except 就是别的语言里 catch 的角色：
 
-```python
+```text
 # Java / C++ / JS
 try { ... } catch (Exception e) { ... } finally { ... }
+```
 
-# Python
+```python
+# Python：catch 的位置换成了 except
 try:
     ...
 except Exception as e:
@@ -282,7 +284,7 @@ with f:
 
 **统一视角：** Python 里 as 只出现在"语句内部"，且永远不能单独用：
 
-```python
+```text
 with open("a") as f:      # with 语句的配件
 except ValueError as e:   # except 语句的配件
 import os as o            # import 语句的配件
