@@ -1,0 +1,11 @@
+# 运行示例脚本时自动产生的文件，不入库
+__pycache__/
+*.pyc
+
+# 以下由示例脚本生成（文件读写、网络请求那几节跑出来的）
+demo_note.txt
+my_config.txt
+downloads/
+
+# 本地虚拟环境
+.venv/
