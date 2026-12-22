@@ -9,7 +9,8 @@
 - 03 `iter()` 和 `__iter__()` 是什么关系？
 - 04 自定义类如何实现可迭代能力？
 - 05 为什么自定义类要这样写？
-- 06 最后总结
+- 06 每种对象都可以提供自己的迭代器；迭代协议
+- 07 最后总结
 
 ---
 
@@ -249,7 +250,95 @@ def __iter__(self):
 
 ---
 
-## 06 最后总结
+## 06 每种对象都可以提供自己的迭代器；迭代协议
+
+> 注意：并不是所有数据结构的 `iter()` 最终都会落到 list、dict、tuple、set 这几种内置容器的迭代器上。更准确地说：**每种可迭代对象都可以提供自己的迭代器实现。**
+
+### 6.1 内置数据结构各自有独立迭代器
+
+```python
+a = [1, 2, 3]
+b = {'a': 1, 'b': 2}
+c = (10, 20, 30)
+d = {100, 200, 300}
+
+print(type(iter(a)))   # list_iterator
+print(type(iter(b)))  # dict_keyiterator
+print(type(iter(c)))  # tuple_iterator
+print(type(iter(d)))   # set_iterator
+```
+
+它们分别有自己的迭代器实现，**并不是都转换成 `list_iterator`**。
+
+### 6.2 自定义类的两种实现方式
+
+**方式一：委托给内部对象**（就是第 04 节的写法），把内部 list 的迭代器交出去：
+
+```python
+class MyData:
+    def __init__(self):
+        self.data = [10, 20, 30]
+
+    def __iter__(self):
+        return iter(self.data)
+```
+
+调用链：
+
+```
+iter(obj)
+   │
+   v
+MyData.__iter__()
+   │
+   v
+iter(self.data)
+   │
+   v
+list.__iter__()
+   │
+   v
+list_iterator
+```
+
+这种情况下，逐层调用最终到达 list 迭代器才成立。
+
+**方式二：自己实现迭代器**（同时写 `__iter__` 和 `__next__`），就不再调用 `list.__iter__()` 来创建迭代器：
+
+```python
+class MyData:
+    def __init__(self):
+        self.index = 0
+        self.data = [10, 20, 30]
+
+    def __iter__(self):
+        return self
+
+    def __next__(self):
+        if self.index >= len(self.data):
+            raise StopIteration
+        value = self.data[self.index]
+        self.index += 1
+        return value
+```
+
+- `__iter__()` 返回 `self`：自己这个对象就是迭代器；
+- `__next__()` 自己维护下标，逐个返回元素；取完后抛出 `StopIteration`。
+
+### 6.3 迭代协议：不要求继承统一基类
+
+Python 并不要求所有数据结构必须继承某个统一的迭代器基类，它规定的是一套**协议**：
+
+| 方法 | 作用 |
+|---|---|
+| `__iter__()` | 返回一个迭代器 |
+| `__next__()` | 返回下一个元素，没有元素时抛出 `StopIteration` |
+
+只要对象遵守这套协议，就可以参与 Python 的迭代机制。
+
+---
+
+## 07 最后总结
 
 | 操作 | 作用 |
 |---|---|
