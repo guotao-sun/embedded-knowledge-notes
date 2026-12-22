@@ -137,6 +137,7 @@
 - [Python 可迭代对象、迭代器与 `__iter__()` 的调用关系](./13-Python/Python-09-语法-可迭代对象与迭代器.md)
 - [Python `del` 关键字与增、改、查操作](./13-Python/Python-10-语法-del关键字与增改查.md)
 - [Python 内置函数与特殊方法协议（`__xxx__`）](./13-Python/Python-11-语法-内置函数与特殊方法协议.md)
+- [Python 列表推导式（List Comprehension）](./13-Python/Python-12-语法-列表推导式.md)
 
 ### 14-LLM
 
