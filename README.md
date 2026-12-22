@@ -135,6 +135,7 @@
 - [Python subprocess 模块讲解](./13-Python/Python-07-进程-subprocess与子进程.md)
 - [Python with 关键字专题：上下文管理机制](./13-Python/Python-08-语法-with关键字上下文管理.md)
 - [Python 可迭代对象、迭代器与 `__iter__()` 的调用关系](./13-Python/Python-09-语法-可迭代对象与迭代器.md)
+- [Python `del` 关键字与增、改、查操作](./13-Python/Python-10-语法-del关键字与增改查.md)
 
 ### 14-LLM
 
